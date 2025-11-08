@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exact Clone • Awards Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- 🔥 Top Info Bar -->
+  <div class="top-info-bar">
+    <div class="container top-info-container">
+      <a href="#">Text 1</a>
+      <a href="#">Text 2</a>
+      <a href="#">Text 3</a>
+      <a href="#">Text 4</a>
+    </div>
+  </div>
+
+  <!-- ✅ Exact Header Section -->
+  <header class="main-header">
+    <div class="container header-container">
+
+      <!-- Left: Logo -->
+      <div class="header-logo">
+        <img src="assets/logo.png" alt="Logo">
+      </div>
+
+      <!-- Center: Search Bar -->
+      <div class="header-search">
+        <input type="text" placeholder="Search">
+        <button class="search-btn">
+          🔍
+        </button>
+      </div>
+
+      <!-- Right: Menu Icons + Text -->
+      <div class="header-right">
+
+        <div class="header-item">
+          <span class="icon">❓</span>
+          <div class="header-text">
+            <div>Help is here</div>
+            <small>0.000.000.000</small>
+          </div>
+        </div>
+
+        <div class="header-item">
+          <span class="icon">📁</span>
+          <div>My Projects</div>
+        </div>
+
+        <div class="header-item">
+          <span class="icon">🤍</span>
+          <div>My Favorites</div>
+        </div>
+
+        <div class="header-item">
+          <span class="icon">👤</span>
+          <div>Sign in</div>
+        </div>
+
+        <div class="header-item">
+          <span class="icon">🛍️</span>
+          <div>Cart</div>
+        </div>
+
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ✅ Black Navigation Bar -->
+  <header class="nav-bar">
+    <div class="container">
+      <nav class="main-nav">
+        <a href="#" class="nav-link active">Home</a>
+        <a href="#" class="nav-link">Ordering</a>
+        <a href="#" class="nav-link">Account</a>
+        <a href="#" class="nav-link">Information</a>
+        <a href="#" class="nav-link">Subscribe</a>
+        <a href="#" class="nav-link">Basket</a>
+        <a href="#" class="nav-link">We Do That!</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ✅ Breadcrumb Bar -->
+  <div class="breadcrumb-bar">
+    <div class="container breadcrumb-container">
+      <a href="#">Home</a>
+      <span class="divider">›</span>
+      <span class="current">Product</span>
+    </div>
+  </div>
+
+
+  <main>
+    <section class="section main-section">
+      <div class="container grid-12 fade-in">
+
+        <!-- Left Sidebar -->
+        <aside class="left-filter card">
+          <h3 class="filt-title">Add Product Details</h3>
+          <div class="filter-group">
+            <h4>Product</h4>
+            <ul class="filt-list">
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+            </ul>
+          </div>
+
+          <div class="sep"></div>
+
+          <div class="filter-group">
+            <h4>Product</h4>
+            <ul class="filt-list">
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+            </ul>
+          </div>
+
+          <div class="sep"></div>
+
+          <div class="filter-group">
+            <h4>Product</h4>
+            <ul class="filt-list">
+              <li><a href="#">Product #</a></li>
+              <li><a href="#">Product #</a></li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Right Main Image Section -->
+        <div class="hero-media card">
+          <div class="ph media-ph" data-ratio="16:9"></div>
+        </div>
+
+      </div>
+
+      <!-- Pills Row -->
+      <div class="container">
+        <div class="pill-rows fade-in">
+          <button class="pill is-active"><span class="ph circle"></span> Holiday</button>
+          <button class="pill"><span class="ph circle"></span> Business Cards</button>
+          <button class="pill"><span class="ph circle"></span> Postcards & Print Advertising</button>
+          <button class="pill"><span class="ph circle"></span> Signs, Banners & Posters</button>
+          <button class="pill"><span class="ph circle"></span> Stickers & Labels</button>
+          <button class="pill"><span class="ph circle"></span> Clothing & Bags</button>
+          <button class="pill"><span class="ph circle"></span> Promotional Products</button>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section products">
+      <div class="container fade-in">
+        <div class="section-head">
+          <h2 class="section-title">Add Featured</h2>
+          <div class="carousel-ctrl">
+            <button class="ctrl prev" data-target="#feat-slider" aria-label="Prev"></button>
+            <button class="ctrl next" data-target="#feat-slider" aria-label="Next"></button>
+          </div>
+        </div>
+        <div id="feat-slider" class="slider">
+          <div class="slide-row">
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-section">
+      <div class="container promo-grid">
+
+        <!-- Promo Card 1 -->
+        <div class="promo-box">
+          <div class="promo-left">
+            <p class="promo-tag">What is Lorem Ipsum?</p>
+            <h2>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</h2>
+            <p class="promo-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </p>
+            <button class="promo-btn">Read more</button>
+          </div>
+
+          <div class="promo-right">
+            <img src="assets/plaque.png" alt="Plaque" class="promo-img">
+          </div>
+        </div>
+
+        <!-- Promo Card 2 -->
+        <div class="promo-box">
+          <div class="promo-left">
+            <p class="promo-tag">What is Lorem Ipsum?</p>
+            <h2>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</h2>
+            <p class="promo-desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </p>
+            <button class="promo-btn">Read more</button>
+          </div>
+
+          <div class="promo-right">
+            <img src="assets/coins.png" alt="Coins" class="promo-img coins">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section products">
+      <div class="container fade-in">
+        <div class="section-head">
+          <h2 class="section-title">Add Trending</h2>
+          <div class="carousel-ctrl">
+            <button class="ctrl prev" data-target="#trend-slider" aria-label="Prev"></button>
+            <button class="ctrl next" data-target="#trend-slider" aria-label="Next"></button>
+          </div>
+        </div>
+        <div id="trend-slider" class="slider">
+          <div class="slide-row">
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card card">
+              <div class="pc-media ph" data-ratio="4:5"></div>
+              <div class="pc-body">
+                <h3 class="pc-title">Product Name Two-Line Max</h3>
+                <div class="pc-meta">
+                  <div class="stars" aria-label="Rating">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span
+                      class="star"></span><span class="star dim"></span>
+                  </div>
+                  <span class="reviews">(128)</span>
+                </div>
+                <div class="pc-price">
+                  <span class="price">₹1,299</span>
+                  <button class="btn sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wide-banner">
+      <div class="container grid-12">
+        <div class="wb-copy card fade-in">
+          <h3>Lorem ipsum is simply dummy text of commonly used title</h3>
+          <p>One or two brief lines to introduce this banner and CTA.</p>
+          <button class="btn">Learn more</button>
+        </div>
+        <div class="wb-media card fade-in">
+          <div class="ph media-ph" data-ratio="16:9"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section">
+      <div class="container">
+        <h2 class="cat-title">Explore all categories</h2>
+
+        <div class="cat-slider-wrapper">
+          <button class="cat-nav left">‹</button>
+
+          <div class="cat-slider">
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/holiday.png" alt=""></div>
+              <p>Holiday</p>
+            </div>
+
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/business-cards.png" alt=""></div>
+              <p>Business Cards</p>
+            </div>
+
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/postcards.png" alt=""></div>
+              <p>Postcards & Print Advertising</p>
+            </div>
+
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/signs.png" alt=""></div>
+              <p>Signs, Banners & Posters</p>
+            </div>
+
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/stickers.png" alt=""></div>
+              <p>Stickers & Labels</p>
+            </div>
+
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/clothing.png" alt=""></div>
+              <p>Clothing & Bags</p>
+            </div>
+
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/promo-products.png" alt=""></div>
+              <p>Promotional Products</p>
+            </div>
+
+            <div class="cat-item">
+              <div class="cat-img"><img src="assets/promo-products.png" alt=""></div>
+              <p>Promotional Products</p>
+            </div>
+          </div>
+
+          <button class="cat-nav right">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="insta-section">
+      <div class="container">
+        <h2 class="insta-title">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</h2>
+        <p class="insta-sub">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+
+        <div class="insta-slider">
+          <button class="insta-nav prev" aria-label="Previous">‹</button>
+
+          <div class="insta-viewport">
+            <ul class="insta-track">
+              <!-- Replace the placeholder images with yours -->
+              <li class="insta-card">
+                <figure class="insta-figure">
+                  <img src="assets/insta-1.jpg" alt="">
+                  <span class="insta-pill">@instaid</span>
+                </figure>
+              </li>
+              <li class="insta-card">
+                <figure class="insta-figure">
+                  <img src="assets/insta-2.jpg" alt="">
+                  <span class="insta-pill">@instaid</span>
+                </figure>
+              </li>
+              <li class="insta-card">
+                <figure class="insta-figure">
+                  <img src="assets/insta-3.jpg" alt="">
+                  <span class="insta-pill">@instaid</span>
+                </figure>
+              </li>
+              <li class="insta-card">
+                <figure class="insta-figure">
+                  <img src="assets/insta-4.jpg" alt="">
+                  <span class="insta-pill">@instaid</span>
+                </figure>
+              </li>
+              <li class="insta-card">
+                <figure class="insta-figure">
+                  <img src="assets/insta-5.jpg" alt="">
+                  <span class="insta-pill">@instaid</span>
+                </figure>
+              </li>
+            </ul>
+          </div>
+
+          <button class="insta-nav next" aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="faq-title">FAQ’s</h2>
+
+        <div class="faq-accordion">
+          <details open>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              <span class="faq-icon"></span>
+            </summary>
+            <div class="faq-body">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </div>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              <span class="faq-icon"></span>
+            </summary>
+            <div class="faq-body">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </div>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              <span class="faq-icon"></span>
+            </summary>
+            <div class="faq-body">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </div>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              <span class="faq-icon"></span>
+            </summary>
+            <div class="faq-body">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </div>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              <span class="faq-icon"></span>
+            </summary>
+            <div class="faq-body">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </div>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+              <span class="faq-icon"></span>
+            </summary>
+            <div class="faq-body">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <div class="container footer-grid fade-in">
+        <div class="f-col">
+          <div class="brand-logo lg"></div>
+          <p class="muted">© 2025 Brand. All rights reserved.</p>
+        </div>
+        <div class="f-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Shipping</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
